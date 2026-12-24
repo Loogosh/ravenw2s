@@ -1,0 +1,8 @@
+## Interface: 11402
+## Title: RavenW2S Zones
+## Notes: AoE zones overlay (conus/circle) driven by Zones API v2
+## Version: 1.0
+SpellDB.lua
+Highlights.lua
+BossSelfAOE.lua
+RavenW2S.lua
